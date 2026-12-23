@@ -1,0 +1,138 @@
+hospital_id,hospital_name,city,state,county_fips,county_name,is_rural,lat,lon,location_source,er_visits,visits_estimated,visits_basis,license_id,site_kind,change,people_nearest,people_past_30,people_past_60,avg_added_minutes,score,score_without_visits,critical,rank_nc,rank_without_visits,rank_in_group
+340040,ECU Health Medical Center,Greenville,NC,37147,Pitt County,false,35.605892364285,-77.400914975112,address,96214,true,split,340040,hospital,unchanged,160993,101978,0,20.3,97.7,97.3,true,1,3,1
+340115,FirstHealth Moore Regional Hospital,Pinehurst,NC,37125,Moore County,false,35.205923706147,-79.458770925052,address,90046,true,split,340115,hospital,unchanged,94122,76119,0,20.3,96.3,96.1,true,2,5,2
+340131,CarolinaEast Medical Center,New Bern,NC,37049,Craven County,true,35.111971707231,-77.066234755628,address,63512,false,medicare,340131,hospital,unchanged,93770,78247,7355,27.2,96.0,98.5,true,3,2,1
+340042,Onslow Memorial Hospital,Jacksonville,NC,37133,Onslow County,false,34.763049136644,-77.382819469815,address,54562,false,medicare,340042,hospital,unchanged,200063,176152,3446,27.3,96.0,99.7,true,4,1,3
+340109,Sentara Albemarle Medical Center,Elizabeth City,NC,37139,Pasquotank County,true,36.2974,-76.2731,address,48093,false,medicare,340109,hospital,moved,69279,54290,4184,22.1,91.8,95.9,true,5,6,2
+340142,Carteret General Hospital,Morehead City,NC,37031,Carteret County,true,34.724949201704,-76.755378133627,address,40781,false,medicare,340142,hospital,unchanged,85520,59979,7807,24.6,91.5,97.3,true,6,4,3
+340010,UNC Health Wayne,Goldsboro,NC,37191,Wayne County,false,35.399715041071,-77.956706340343,address,64600,false,medicare,340010,hospital,unchanged,122193,54328,0,16.0,90.7,91.1,true,7,12,4
+340027,UNC Lenoir Health Care,Kinston,NC,37107,Lenoir County,true,35.290134882336,-77.580498960772,address,41617,false,medicare,340027,hospital,unchanged,74200,51243,0,17.8,87.6,92.2,true,8,10,4
+NC-beaufort,ECU Health Beaufort Hospital,Washington,NC,37013,Beaufort County,true,35.549017,-77.039515,address,34459,true,split,340040,hospital,added,57658,35461,3712,21.6,86.1,92.4,true,9,9,5
+340050,UNC Health Southeastern,Lumberton,NC,37155,Robeson County,true,34.636506002126,-79.010610487818,address,53381,false,medicare,340050,hospital,unchanged,86691,41026,0,15.4,86.0,87.5,true,10,16,6
+340064,Wilkes Medical Center,North Wilkesboro,NC,37193,Wilkes County,true,36.158534572168,-81.157053563689,address,30968,false,medicare,340064,hospital,unchanged,59790,45390,0,20.3,85.1,93.9,true,11,8,7
+340119,Atrium Health Stanly,Albemarle,NC,37167,Stanly County,true,35.362659316314,-80.194208450971,address,30855,false,medicare,340119,hospital,unchanged,63130,42320,0,18.9,83.5,92.1,true,12,11,8
+340003,Northern Regional Hospital,Mount Airy,NC,37171,Surry County,true,36.489140412237,-80.611110763236,address,34024,false,medicare,340003,hospital,unchanged,70539,29837,0,17.5,82.8,88.4,true,13,13,9
+341324,Outer Banks Hospital,Nags Head,NC,37055,Dare County,true,35.941548052117,-75.617402909548,address,21250,false,medicare,341324,hospital,unchanged,39999,37016,32643,49.9,81.6,94.5,true,14,7,10
+340024,Sampson Regional Medical Center,Clinton,NC,37163,Sampson County,true,35.008243975335,-78.323923768405,address,29206,false,medicare,340024,hospital,unchanged,49563,32162,0,16.1,79.0,87.5,true,15,16,11
+340020,Central Carolina Hospital,Sanford,NC,37105,Lee County,true,35.470098005471,-79.188482537405,address,27612,false,medicare,340020,hospital,unchanged,107728,53949,0,14.9,78.5,88.0,true,16,14,12
+340008,Scotland Memorial Hospital,Laurinburg,NC,37165,Scotland County,true,34.75177249798,-79.470539951351,address,50128,false,medicare,340008,hospital,unchanged,68757,18677,0,13.6,76.6,76.5,true,17,26,13
+340002,Mission Hospital,Asheville,NC,37021,Buncombe County,false,35.578626085057,-82.549453604359,address,79901,true,split,340002,hospital,unchanged,240607,23472,0,8.1,76.5,71.8,true,18,36,5
+340099,ECU Health Roanoke-Chowan Hospital,Ahoskie,NC,37091,Hertford County,true,36.285153689021,-76.994016450013,address,21833,false,medicare,340099,hospital,unchanged,36671,26446,0,16.7,76.3,87.4,true,19,18,14
+340070,Alamance Regional Medical Center,Burlington,NC,37001,Alamance County,false,36.064200964052,-79.501815414088,address,61825,false,medicare,340070,hospital,unchanged,189589,18596,0,11.7,75.9,73.5,true,20,30,6
+340039,Iredell Memorial Hospital,Statesville,NC,37097,Iredell County,false,35.799138158182,-80.876864676466,address,44081,false,medicare,340039,hospital,unchanged,109732,16335,0,13.4,74.7,74.8,true,21,29,7
+340068,Columbus Regional Healthcare System,Whiteville,NC,37047,Columbus County,true,34.338448693257,-78.695255333676,address,25093,false,medicare,340068,hospital,unchanged,38281,19530,0,17.8,74.3,84.1,true,22,21,15
+340123,Randolph Hospital,Asheboro,NC,37151,Randolph County,false,35.711475724029,-79.814912349319,address,33626,false,medicare,340123,hospital,unchanged,102399,20138,0,14.4,74.2,78.2,true,23,23,8
+341329,Blue Ridge Regional Hospital,Spruce Pine,NC,37121,Mitchell County,true,35.910569160633,-82.062717848436,address,17255,false,medicare,341329,hospital,unchanged,41828,24344,0,18.1,73.2,87.9,true,24,15,16
+340028,Cape Fear Valley Medical Center,Fayetteville,NC,37051,Cumberland County,false,35.032750511084,-78.93130367955,address,90270,false,medicare,340028,hospital,unchanged,287070,15702,0,8.2,72.8,66.5,true,25,53,9
+340159,Person Memorial Hospital,Roxboro,NC,37145,Person County,false,36.407048989075,-78.985310155044,address,15594,false,medicare,340159,hospital,unchanged,45110,25431,0,17.2,72.0,87.2,true,26,19,10
+340147,UNC Health Nash,Rocky Mount,NC,37127,Nash County,false,35.972968960835,-77.848422852113,address,70375,false,medicare,340147,hospital,unchanged,114042,10881,0,12.9,71.8,66.7,true,27,52,11
+340120,ECU Health Duplin Hospital,Kenansville,NC,37061,Duplin County,true,34.963022646977,-77.961019526544,address,28808,false,medicare,340120,hospital,unchanged,38046,21127,0,14.3,71.3,78.4,true,28,22,17
+340145,Atrium Health Lincoln,Lincolnton,NC,37109,Lincoln County,false,35.488207943174,-81.201672739905,address,41677,false,medicare,340145,hospital,unchanged,88920,16050,0,10.5,70.4,70.5,true,29,41,12
+NC-richmond,FirstHealth Moore Regional Hospital - Richmond,Rockingham,NC,37153,Richmond County,true,34.930378,-79.751064,address,41907,true,split,340115,hospital,added,43804,8381,0,16.3,70.2,70.1,false,30,42,18
+341325,Ashe Memorial Hospital,Jefferson,NC,37009,Ashe County,true,36.423605166033,-81.458736497616,address,12005,false,medicare,341325,hospital,unchanged,24187,16596,0,22.5,70.1,86.0,true,31,20,19
+NC-scottshill,Novant Health Scotts Hill Medical Center,Wilmington,NC,37129,New Hanover County,false,34.315074,-77.769341,address,31496,true,split,340141,hospital,added,106957,23042,0,9.2,69.2,73.3,true,32,32,13
+340158,Novant Health Brunswick Medical Center,Supply,NC,37019,Brunswick County,false,34.029946,-78.260564,address,39264,false,medicare,340158,hospital,moved,38736,14728,0,10.5,68.4,68.9,true,33,47,14
+340130,Atrium Health Union,Monroe,NC,37179,Union County,false,34.974674942009,-80.522705816437,address,43461,true,split,340130,hospital,unchanged,91200,15215,0,8.6,68.1,66.9,true,34,51,15
+340184,Haywood Regional Medical Center,Clyde,NC,37087,Haywood County,true,35.525323292204,-82.941865209405,address,27391,false,medicare,340184,hospital,unchanged,67658,13173,3948,15.4,68.1,75.4,true,34,28,20
+NC-harnett,Central Harnett Hospital,Lillington,NC,37085,Harnett County,true,35.423941,-78.809001,address,29665,true,split,340071,hospital,added,83878,22979,0,9.3,67.6,73.1,true,36,33,21
+340051,Watauga Medical Center,Boone,NC,37189,Watauga County,true,36.196815752651,-81.652486598693,address,23682,false,medicare,340051,hospital,unchanged,49554,10930,0,19.2,67.5,76.3,true,37,27,22
+NC-franklin,Maria Parham Franklin ER,Louisburg,NC,37069,Franklin County,false,36.11239,-78.29487,address,21197,true,split,340132,er_only,added,56773,23981,0,11.1,67.2,76.7,true,38,25,16
+340151,ECU Health North Hospital,Roanoke Rapids,NC,37083,Halifax County,true,36.436816,-77.646089,address,29051,false,medicare,340151,hospital,moved,55312,10855,0,15.8,66.0,71.5,true,39,38,23
+340013,Rutherford Regional Medical Center,Rutherfordton,NC,37161,Rutherford County,true,35.363402376781,-81.96500147079,address,30404,false,medicare,340013,hospital,unchanged,57481,11053,0,14.6,65.8,70.1,true,40,42,24
+340097,Hugh Chatham Memorial Hospital,Elkin,NC,37171,Surry County,true,36.262511298888,-80.838202539048,address,24819,false,medicare,340097,hospital,unchanged,47571,15742,0,12.4,65.1,72.8,true,41,35,25
+341328,Erlanger Murphy Medical Center,Murphy,NC,37039,Cherokee County,true,35.072714634663,-83.965123511302,address,15941,false,medicare,341328,hospital,unchanged,30308,14637,0,16.2,65.0,78.1,true,42,24,26
+340126,Wilson Medical Center,Wilson,NC,37195,Wilson County,true,35.720651823758,-77.943191951607,address,39620,false,medicare,340126,hospital,unchanged,87608,6550,0,14.9,64.1,63.4,false,43,56,27
+341326,Angel Medical Center,Franklin,NC,37113,Macon County,true,35.1945,-83.3577,address,21593,false,medicare,341326,hospital,moved,31465,9017,0,16.0,62.7,70.7,false,44,39,28
+340041,Caldwell Memorial Hospital,Lenoir,NC,37027,Caldwell County,false,35.911051852733,-81.536426934332,address,27222,false,medicare,340041,hospital,unchanged,73111,12392,0,12.4,62.4,68.4,true,45,48,17
+NC-draw,Cone Health Drawbridge Parkway ER,Greensboro,NC,37081,Guilford County,false,36.139226,-79.864804,address,67086,true,split,340091,er_only,added,153794,11412,0,4.3,62.2,55.1,true,46,65,18
+341315,Cape Fear Valley-Bladen County Hospital,Elizabethtown,NC,37017,Bladen County,true,34.623460998123,-78.608292530449,address,15779,false,medicare,341315,hospital,unchanged,28351,14126,0,14.5,61.0,73.3,true,47,31,29
+341319,Transylvania Regional Hospital,Brevard,NC,37175,Transylvania County,true,35.256459,-82.712202,address,15998,false,medicare,341319,hospital,moved,36553,12212,0,15.0,61.0,72.9,true,48,34,30
+341318,ECU Health Chowan Hospital,Edenton,NC,37041,Chowan County,true,36.07114545003,-76.609659839048,address,19623,false,medicare,341318,hospital,unchanged,25058,10627,0,15.0,60.5,69.9,true,49,44,31
+340060,UNC Rockingham Hospital,Eden,NC,37157,Rockingham County,false,36.493505337659,-79.738759702541,address,20753,false,medicare,340060,hospital,unchanged,35522,10176,0,14.8,60.4,68.4,true,50,49,19
+340021,Atrium Health Cleveland,Shelby,NC,37045,Cleveland County,true,35.301573260434,-81.536517726675,address,52972,true,split,340021,hospital,unchanged,83392,6397,0,8.4,58.5,53.3,false,51,69,32
+341311,Chatham Hospital,Siler City,NC,37037,Chatham County,false,35.722974215248,-79.422016254032,address,13975,true,estimated,341311,hospital,unchanged,42640,14083,0,12.8,58.4,70.6,true,52,40,20
+341303,FirstHealth Montgomery Memorial Hospital,Troy,NC,37123,Montgomery County,true,35.36420058649,-79.891443153544,address,11229,true,estimated,341303,hospital,unchanged,23597,12861,0,14.5,58.3,71.6,true,53,37,33
+341307,Pender Memorial Hospital,Burgaw,NC,37141,Pender County,false,34.551235474352,-77.920342877896,address,20323,false,medicare,341307,hospital,unchanged,35961,12158,0,10.9,57.8,65.8,true,54,55,21
+340084,Atrium Health Anson,Wadesboro,NC,37007,Anson County,false,34.978464693271,-80.110908744645,address,17714,false,medicare,340084,hospital,unchanged,24447,7521,0,15.2,56.8,67.0,false,55,50,22
+340096,Lexington Medical Center,Lexington,NC,37057,Davidson County,false,35.805433679333,-80.288531946155,address,36298,false,medicare,340096,hospital,unchanged,91699,7260,0,8.2,56.8,55.3,false,56,64,23
+340061,UNC Hospitals,Chapel Hill,NC,37135,Orange County,false,35.903081917912,-79.050307186562,address,71563,true,split,340061,hospital,unchanged,148189,3722,0,7.4,56.5,47.4,false,57,72,24
+341314,Washington Regional Medical Center,Plymouth,NC,37187,Washington County,true,35.86378649147,-76.729940161705,address,2621,true,estimated,341314,hospital,unchanged,18021,6669,0,18.2,55.8,69.8,false,58,45,34
+341316,Highlands-Cashiers Hospital,Highlands,NC,37113,Macon County,true,35.086357862745,-83.185688981355,address,6611,false,medicare,341316,hospital,unchanged,9000,6550,0,19.7,55.8,69.2,false,58,46,34
+340075,UNC Health Blue Ridge - Morganton,Morganton,NC,37023,Burke County,false,35.724153977007,-81.658775031788,address,37470,true,split,340075,hospital,unchanged,63094,4311,0,9.5,54.9,52.2,false,60,70,25
+340141,Novant Health New Hanover Regional Medical Center,Wilmington,NC,37129,New Hanover County,false,34.204403533236,-77.923573408231,address,60442,true,split,340141,hospital,unchanged,205260,2719,0,8.1,54.5,47.2,false,61,73,26
+341327,J. Arthur Dosher Memorial Hospital,Southport,NC,37019,Brunswick County,false,33.92878857914,-78.022083005156,address,11481,false,medicare,341327,hospital,unchanged,30562,8403,0,14.5,54.1,66.2,false,62,54,27
+340016,Harris Regional Hospital,Sylva,NC,37099,Jackson County,true,35.384387222831,-83.203027819204,address,20398,false,medicare,340016,hospital,unchanged,32737,6292,0,14.1,53.1,59.7,false,63,59,36
+NC-annie,Annie Penn Hospital,Reidsville,NC,37157,Rockingham County,false,36.354456,-79.666303,address,19085,true,split,340091,hospital,added,43051,5884,0,14.7,52.9,61.2,false,64,57,28
+340107,ECU Health Edgecombe Hospital,Tarboro,NC,37065,Edgecombe County,false,35.922823013936,-77.556289811669,address,27837,false,medicare,340107,hospital,unchanged,36943,4790,0,10.8,51.8,54.5,false,65,66,29
+340087,Mission Hospital McDowell,Marion,NC,37111,McDowell County,true,35.663407743581,-82.027708783376,address,25221,false,medicare,340087,hospital,unchanged,42341,3731,0,12.5,51.7,55.6,false,66,63,37
+NC-kingsmt,Atrium Health Kings Mountain,Kings Mountain,NC,37045,Cleveland County,true,35.240935,-81.356015,address,36690,true,split,340021,hospital,added,57760,3223,0,7.5,50.2,46.8,false,67,74,38
+NC-wmnorth,WakeMed North Hospital,Raleigh,NC,37183,Wake County,false,35.909097,-78.599549,address,55558,false,published,340069,hospital,added,196956,4477,0,3.5,49.1,40.8,false,68,78,30
+341322,AdventHealth Polk,Columbus,NC,37149,Polk County,true,35.240888049313,-82.212806478721,address,12078,true,estimated,341322,hospital,unchanged,45640,8998,0,9.0,48.8,59.2,false,69,60,39
+341320,Alleghany Memorial Hospital,Sparta,NC,37005,Alleghany County,true,36.509012618625,-81.115005074985,address,6597,true,estimated,341320,hospital,unchanged,20516,7313,0,11.9,48.7,60.5,false,70,58,40
+340090,UNC Health Johnston - Smithfield,Smithfield,NC,37101,Johnston County,false,35.513112,-78.333994,address,28900,true,split,340090,hospital,moved,68452,2133,0,10.0,47.7,48.8,false,71,71,31
+341317,Lifebrite Community Hospital of Stokes,Danbury,NC,37169,Stokes County,false,36.41734,-80.23108,address,4059,true,estimated,341317,hospital,moved,20926,8306,0,10.4,47.5,59.2,false,72,60,32
+340132,Maria Parham Health,Henderson,NC,37181,Vance County,true,36.330682,-78.447907,address,19389,true,split,340132,hospital,moved,51930,6628,0,7.8,47.1,53.3,false,73,68,41
+341304,ECU Health Bertie Hospital,Windsor,NC,37015,Bertie County,true,35.98926131303,-76.927432630024,address,15525,false,medicare,341304,hospital,unchanged,22683,5726,0,11.1,46.7,55.8,false,74,62,42
+340032,CaroMont Regional Medical Center,Gastonia,NC,37071,Gaston County,false,35.274767695774,-81.138078193775,address,65964,true,split,340032,hospital,unchanged,126852,994,0,4.1,46.5,35.7,false,75,84,33
+340143,Catawba Valley Medical Center,Hickory,NC,37035,Catawba County,false,35.71369621131,-81.265109494948,address,55499,false,medicare,340143,hospital,unchanged,85252,1080,0,3.6,44.5,35.2,false,76,85,34
+341323,Charles A. Cannon Jr. Memorial Hospital,Linville,NC,37011,Avery County,true,36.06186,-81.88822,address,9197,false,medicare,341323,hospital,moved,17573,3677,0,12.2,43.8,53.9,false,77,67,43
+NC-wendell,WakeMed Wendell Healthplex ER,Wendell,NC,37183,Wake County,false,35.7764,-78.4335,address,29780,true,split,340069,er_only,added,79051,1398,0,7.0,43.4,42.6,false,78,77,35
+NC-steelecreek,Atrium Health Steele Creek ER,Charlotte,NC,37119,Mecklenburg County,false,35.09992,-80.992229,address,33337,true,split,340098,er_only,added,97879,774,0,6.1,42.6,38.9,false,79,80,36
+340014,Novant Health Forsyth Medical Center,Winston-Salem,NC,37067,Forsyth County,false,36.074006971579,-80.298526322793,address,91690,true,split,340014,hospital,unchanged,159035,2087,0,1.2,42.3,28.2,false,80,87,37
+340116,Frye Regional Medical Center,Hickory,NC,37035,Catawba County,false,35.736873373118,-81.337703159915,address,31109,false,medicare,340116,hospital,unchanged,93377,1299,0,4.3,41.4,38.9,false,81,80,38
+340047,Atrium Health Wake Forest Baptist,Winston-Salem,NC,37067,Forsyth County,false,36.09022,-80.271415,address,84827,true,split,340047,hospital,moved,186042,1015,0,1.7,41.3,27.6,false,82,88,39
+340155,Duke Regional Hospital,Durham,NC,37063,Durham County,false,36.037655878969,-78.897468525504,address,64126,false,medicare,340155,hospital,unchanged,117519,712,0,3.0,41.3,29.9,false,83,86,40
+340127,Granville Health System,Oxford,NC,37077,Granville County,true,36.325907272848,-78.59455782107,address,20483,false,medicare,340127,hospital,unchanged,42289,2304,0,5.6,40.1,43.4,false,84,76,44
+340071,Cape Fear Valley Betsy Johnson Hospital,Dunn,NC,37085,Harnett County,true,35.305823,-78.63451,address,18376,true,split,340071,hospital,moved,51958,2227,0,7.8,39.9,45.7,false,85,75,45
+340017,Pardee Hospital,Hendersonville,NC,37089,Henderson County,false,35.320676710474,-82.46807395098,address,32139,false,medicare,340017,hospital,unchanged,82563,882,0,4.2,39.8,35.8,false,86,83,41
+NC-hillsb,UNC Hospitals Hillsborough Campus,Hillsborough,NC,37135,Orange County,false,36.038425,-79.09024,address,27495,true,split,340061,hospital,added,56934,1187,0,4.3,38.2,37.9,false,87,82,42
+341305,Swain Community Hospital,Bryson City,NC,37173,Swain County,true,35.435074600617,-83.44461452309,address,9085,false,medicare,341305,hospital,unchanged,17997,698,0,7.2,31.8,39.1,false,88,79,46
+340015,Novant Health Rowan Medical Center,Salisbury,NC,37159,Rowan County,false,35.681935423246,-80.471376419154,address,43538,false,medicare,340015,hospital,unchanged,85491,0,0,7.4,28.2,16.8,false,89,90,43
+340004,High Point Medical Center,High Point,NC,37081,Guilford County,false,35.962436551023,-80.012112236301,address,52818,false,medicare,340004,hospital,unchanged,121814,0,0,5.9,27.9,15.2,false,90,93,44
+340001,Atrium Health Cabarrus,Concord,NC,37025,Cabarrus County,false,35.434482139882,-80.603097468258,address,69984,true,split,340001,hospital,unchanged,137098,0,0,4.0,27.1,11.0,false,91,102,45
+NC-clayton,UNC Health Johnston - Clayton,Clayton,NC,37101,Johnston County,false,35.628668,-78.503464,address,52440,true,split,340090,hospital,added,124207,0,0,4.4,26.0,13.0,false,92,100,46
+NC-southpark,Atrium Health SouthPark ER,Charlotte,NC,37119,Mecklenburg County,false,35.14643,-80.823396,address,59647,true,split,340113,er_only,added,65314,0,0,3.6,24.3,9.7,false,93,106,47
+NC-garner,WakeMed Garner Healthplex ER,Garner,NC,37183,Wake County,false,35.699951,-78.596151,address,39861,false,published,340069,er_only,added,107010,0,0,4.5,24.1,13.2,false,94,99,48
+NC-hollysp,UNC Health Rex Holly Springs Hospital,Holly Springs,NC,37183,Wake County,false,35.641749,-78.832889,address,31899,false,published,340114,hospital,added,120484,0,0,7.1,24.0,16.3,false,95,91,49
+340173,WakeMed Cary Hospital,Cary,NC,37183,Wake County,false,35.740605116835,-78.780050414777,address,72325,false,medicare,340173,hospital,unchanged,137386,0,0,2.9,24.0,6.6,false,96,115,50
+340166,Atrium Health University City,Charlotte,NC,37119,Mecklenburg County,false,35.306153989031,-80.749385206646,address,60919,true,split,340166,hospital,unchanged,176510,0,0,3.4,23.8,8.5,false,97,109,51
+340085,Novant Health Thomasville Medical Center,Thomasville,NC,37057,Davidson County,false,35.881669969104,-80.109271967383,address,31586,false,medicare,340085,hospital,unchanged,54134,0,0,5.6,22.4,14.6,false,98,94,52
+340069,WakeMed Raleigh Campus,Raleigh,NC,37183,Wake County,false,35.785826556019,-78.589300197869,address,136102,false,published,340069,hospital,unchanged,75239,0,0,1.7,22.0,2.5,false,99,129,53
+NC-kernersville,Novant Health Kernersville Medical Center,Kernersville,NC,37067,Forsyth County,false,36.092711,-80.045664,address,31164,true,split,340014,hospital,added,54053,0,0,5.2,21.7,14.1,false,100,96,54
+340091,Moses H. Cone Memorial Hospital,Greensboro,NC,37081,Guilford County,false,36.091024757685,-79.788736974362,address,74729,true,split,340091,hospital,unchanged,168571,0,0,2.0,21.5,3.3,false,101,127,55
+340030,Duke University Hospital,Durham,NC,37063,Durham County,false,36.008131168514,-78.937380010286,address,64340,true,split,340030,hospital,unchanged,151792,0,0,2.4,21.4,4.7,false,102,122,56
+340114,UNC Health Rex Hospital,Raleigh,NC,37183,Wake County,false,35.815523292114,-78.702469212194,address,64331,false,published,340114,hospital,unchanged,68377,0,0,2.1,20.6,3.9,false,103,125,57
+340188,Cape Fear Valley Hoke Hospital,Raeford,NC,37093,Hoke County,false,35.02983,-79.1074,address,48875,false,medicare,340188,hospital,moved,54261,0,0,2.9,20.1,6.1,false,104,117,58
+NC-waxhaw,Atrium Health Waxhaw ER,Waxhaw,NC,37179,Union County,false,34.964805,-80.763671,address,25956,true,split,340130,er_only,added,54466,0,0,6.5,20.1,15.7,false,105,92,59
+340129,Duke Health Lake Norman Hospital,Mooresville,NC,37097,Iredell County,false,35.5477,-80.8513,address,28654,false,medicare,340129,hospital,moved,93579,0,0,5.4,19.9,14.3,false,106,95,60
+340053,Novant Health Presbyterian Medical Center,Charlotte,NC,37119,Mecklenburg County,false,35.212900124959,-80.825498836613,address,75457,false,medicare,340053,hospital,unchanged,123126,0,0,0.4,19.0,0.0,false,107,137,61
+NC-unionwest,Atrium Health Union West,Stallings,NC,37179,Union County,false,35.0977,-80.6754,address,31656,true,split,340130,hospital,added,66429,0,0,3.6,18.4,9.4,false,108,107,62
+NC-fhhoke,FirstHealth Moore Regional Hospital - Hoke,Raeford,NC,37093,Hoke County,false,35.021217,-79.151915,address,34765,true,split,340115,hospital,added,36338,0,0,3.0,18.1,7.2,false,109,114,63
+NC-brier,WakeMed Brier Creek Healthplex ER,Raleigh,NC,37183,Wake County,false,35.91894,-78.782957,address,30105,false,published,340069,er_only,added,145483,0,0,4.0,18.0,10.8,false,110,103,64
+NC-dukeral,Duke Raleigh Hospital,Raleigh,NC,37183,Wake County,false,35.828868,-78.619519,address,47736,false,published,340030,hospital,added,149513,0,0,1.8,17.4,3.0,false,111,128,65
+340190,Novant Health Mint Hill Medical Center,Charlotte,NC,37119,Mecklenburg County,false,35.224889257873,-80.648583614073,address,30997,false,medicare,340190,hospital,unchanged,100915,0,0,3.3,16.8,8.3,false,112,110,66
+340156,Cherokee Indian Hospital,Cherokee,NC,37099,Jackson County,true,35.483183,-83.322153,address,10347,true,estimated,340156,hospital,moved,11024,0,0,9.0,16.8,19.9,false,113,89,47
+340023,AdventHealth Hendersonville,Hendersonville,NC,37089,Henderson County,false,35.39075440365,-82.488612680856,address,33842,false,medicare,340023,hospital,unchanged,16221,0,0,2.9,16.5,5.8,false,114,118,67
+NC-wesley,Wesley Long Hospital,Greensboro,NC,37081,Guilford County,false,36.081275,-79.828382,address,37374,true,split,340091,hospital,added,81843,0,0,2.2,16.3,4.1,false,115,124,68
+340098,Atrium Health Pineville,Charlotte,NC,37119,Mecklenburg County,false,35.090723226514,-80.869927058776,address,33699,true,split,340098,hospital,unchanged,98941,0,0,2.6,16.2,5.5,false,116,119,69
+340183,Novant Health Huntersville Medical Center,Huntersville,NC,37119,Mecklenburg County,false,35.406666,-80.859166,address,42047,false,medicare,340183,hospital,moved,83295,0,0,1.6,16.0,2.2,false,117,130,70
+340171,Novant Health Matthews Medical Center,Matthews,NC,37119,Mecklenburg County,false,35.12187553809,-80.714353693527,address,32616,false,medicare,340171,hospital,unchanged,93475,0,0,2.4,15.3,5.0,false,118,121,71
+NC-mchp,Cone Health MedCenter High Point ER,High Point,NC,37081,Guilford County,false,36.047448,-79.9751,address,19161,true,split,340091,er_only,added,43223,0,0,4.6,15.1,13.8,false,119,97,72
+NC-apex,WakeMed Apex Healthplex ER,Apex,NC,37183,Wake County,false,35.738977,-78.868928,address,20739,false,published,340069,er_only,added,140838,0,0,4.2,14.9,11.6,false,120,101,73
+NC-kannapolis,Atrium Health Kannapolis ER,Kannapolis,NC,37025,Cabarrus County,false,35.499766,-80.56795,address,23850,true,split,340001,er_only,added,46722,0,0,3.7,14.8,10.2,false,121,105,74
+NC-mercy,Atrium Health Mercy,Charlotte,NC,37119,Mecklenburg County,false,35.209086,-80.821044,address,42941,true,split,340113,hospital,added,47020,0,0,0.4,14.6,0.3,false,122,136,75
+NC-mtisland,Atrium Health Mountain Island ER,Charlotte,NC,37119,Mecklenburg County,false,35.324043,-80.947115,address,30154,false,published,340166,er_only,added,65523,0,0,2.9,14.6,6.3,false,122,116,75
+340113,Atrium Health Carolinas Medical Center,Charlotte,NC,37119,Mecklenburg County,false,35.205168650637,-80.840773334625,address,36684,true,split,340113,hospital,unchanged,40169,0,0,1.3,14.0,1.7,false,124,132,77
+NC-providence,Atrium Health Providence ER,Charlotte,NC,37119,Mecklenburg County,false,35.05262,-80.769656,address,23928,true,split,340098,er_only,added,70252,0,0,3.2,12.9,7.7,false,125,112,78
+NC-valdese,UNC Health Blue Ridge - Valdese,Valdese,NC,37023,Burke County,false,35.75091,-81.52523,address,12512,true,split,340075,hospital,added,21067,0,0,4.6,12.4,13.5,false,126,98,79
+NC-arden,Mission South Asheville ER,Arden,NC,37021,Buncombe County,false,35.457429,-82.511101,address,18612,true,split,340002,er_only,added,56047,0,0,3.8,12.1,10.5,false,127,104,80
+NC-harrisburg,Atrium Health Harrisburg ER,Harrisburg,NC,37025,Cabarrus County,false,35.284189,-80.665341,address,20174,true,split,340001,er_only,added,39520,0,0,3.5,11.9,8.8,false,128,108,81
+NC-belmont,CaroMont Regional Medical Center - Belmont,Belmont,NC,37071,Gaston County,false,35.259656,-81.030754,address,25299,true,split,340032,hospital,added,50157,0,0,2.6,11.5,5.2,false,129,120,82
+NC-davie,Davie Medical Center,Bermuda Run,NC,37059,Davie County,false,36.01144,-80.449934,address,19910,true,split,340047,hospital,added,43665,0,0,3.1,10.7,7.4,false,130,113,83
+NC-mtholly,CaroMont Mount Holly ER,Mount Holly,NC,37071,Gaston County,false,35.297351,-81.011033,address,18584,true,split,340032,er_only,added,37852,0,0,3.3,9.9,8.0,false,131,111,84
+NC-concord,Atrium Health Concord ER,Concord,NC,37025,Cabarrus County,false,35.3638,-80.6996,address,20268,true,split,340001,er_only,added,39705,0,0,2.4,8.5,4.4,false,132,123,85
+NC-clemmons,Novant Health Clemmons Medical Center,Clemmons,NC,37067,Forsyth County,false,36.0331,-80.3955,address,19197,true,split,340014,hospital,added,33297,0,0,2.1,7.1,3.6,false,133,126,86
+NC-ahhunt,Atrium Health Huntersville ER,Huntersville,NC,37119,Mecklenburg County,false,35.438639,-80.865405,address,18944,false,published,340166,er_only,added,50667,0,0,1.4,5.4,1.9,false,134,131,87
+NC-lakenorman,Atrium Health Lake Norman,Cornelius,NC,37119,Mecklenburg County,false,35.4644,-80.871,address,17196,true,split,340166,hospital,added,49824,0,0,1.2,3.9,1.4,false,135,133,88
+340195,Novant Health Ballantyne Medical Center,Charlotte,NC,37119,Mecklenburg County,false,35.041257883629,-80.8437177863,address,17713,false,medicare,340195,hospital,unchanged,22558,0,0,0.7,3.5,0.6,false,136,135,89
+NC-ballantyne,Atrium Health Ballantyne ER,Charlotte,NC,37119,Mecklenburg County,false,35.031385,-80.850793,address,13742,true,split,340098,er_only,added,40346,0,0,1.0,2.4,0.8,false,137,134,90

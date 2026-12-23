@@ -1,0 +1,26 @@
+rank_nc,hospital_name,city,county_name,is_rural,score,people_past_30,added_minutes,er_visits,visits_basis,rank_without_visits
+1,ECU Health Medical Center,Greenville,Pitt County,False,97.7,101978.0,20.3,96214,split,3
+2,FirstHealth Moore Regional Hospital,Pinehurst,Moore County,False,96.3,76119.0,20.3,90046,split,5
+3,CarolinaEast Medical Center,New Bern,Craven County,True,96.0,78247.0,27.2,63512,medicare,2
+4,Onslow Memorial Hospital,Jacksonville,Onslow County,False,96.0,176152.0,27.3,54562,medicare,1
+5,Sentara Albemarle Medical Center,Elizabeth City,Pasquotank County,True,91.8,54290.0,22.1,48093,medicare,6
+6,Carteret General Hospital,Morehead City,Carteret County,True,91.5,59979.0,24.6,40781,medicare,4
+7,UNC Health Wayne,Goldsboro,Wayne County,False,90.7,54328.0,16.0,64600,medicare,12
+8,UNC Lenoir Health Care,Kinston,Lenoir County,True,87.6,51243.0,17.8,41617,medicare,10
+9,ECU Health Beaufort Hospital,Washington,Beaufort County,True,86.1,35461.0,21.6,34459,split,9
+10,UNC Health Southeastern,Lumberton,Robeson County,True,86.0,41026.0,15.4,53381,medicare,16
+11,Wilkes Medical Center,North Wilkesboro,Wilkes County,True,85.1,45390.0,20.3,30968,medicare,8
+12,Atrium Health Stanly,Albemarle,Stanly County,True,83.5,42320.0,18.9,30855,medicare,11
+13,Northern Regional Hospital,Mount Airy,Surry County,True,82.8,29837.0,17.5,34024,medicare,13
+14,Outer Banks Hospital,Nags Head,Dare County,True,81.6,37016.0,49.9,21250,medicare,7
+15,Sampson Regional Medical Center,Clinton,Sampson County,True,79.0,32162.0,16.1,29206,medicare,16
+16,Central Carolina Hospital,Sanford,Lee County,True,78.5,53949.0,14.9,27612,medicare,14
+17,Scotland Memorial Hospital,Laurinburg,Scotland County,True,76.6,18677.0,13.6,50128,medicare,26
+18,Mission Hospital,Asheville,Buncombe County,False,76.5,23472.0,8.1,79901,split,36
+19,ECU Health Roanoke-Chowan Hospital,Ahoskie,Hertford County,True,76.3,26446.0,16.7,21833,medicare,18
+20,Alamance Regional Medical Center,Burlington,Alamance County,False,75.9,18596.0,11.7,61825,medicare,30
+21,Iredell Memorial Hospital,Statesville,Iredell County,False,74.7,16335.0,13.4,44081,medicare,29
+22,Columbus Regional Healthcare System,Whiteville,Columbus County,True,74.3,19530.0,17.8,25093,medicare,21
+23,Randolph Hospital,Asheboro,Randolph County,False,74.2,20138.0,14.4,33626,medicare,23
+24,Blue Ridge Regional Hospital,Spruce Pine,Mitchell County,True,73.2,24344.0,18.1,17255,medicare,15
+25,Cape Fear Valley Medical Center,Fayetteville,Cumberland County,False,72.8,15702.0,8.2,90270,medicare,53

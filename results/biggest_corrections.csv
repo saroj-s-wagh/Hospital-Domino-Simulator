@@ -1,0 +1,26 @@
+hospital_id,hospital_name,change,people_past_30_before,people_past_30_after,added_minutes_before,added_minutes_after,critical_before,critical_after
+340141,Novant Health New Hanover Regional Medical Center,unchanged,178199,2719.0,18.0,8.1,True,False
+340028,Cape Fear Valley Medical Center,unchanged,96523,15702.0,14.9,8.2,True,True
+340060,UNC Rockingham Hospital,unchanged,69279,10176.0,15.2,14.8,True,True
+340071,Cape Fear Valley Betsy Johnson Hospital,moved,56843,2227.0,10.7,7.8,True,False
+340040,ECU Health Medical Center,unchanged,154500,101978.0,23.0,20.3,True,True
+340020,Central Carolina Hospital,unchanged,80461,53949.0,17.0,14.9,True,True
+340091,Moses H. Cone Memorial Hospital,unchanged,25200,0.0,9.8,2.0,True,False
+340002,Mission Hospital,unchanged,48173,23472.0,11.5,8.1,True,True
+340158,Novant Health Brunswick Medical Center,moved,38411,14728.0,16.3,10.5,True,True
+340090,UNC Health Johnston - Smithfield,moved,25089,2133.0,9.5,10.0,True,False
+340069,WakeMed Raleigh Campus,unchanged,22226,0.0,4.2,1.7,True,False
+340070,Alamance Regional Medical Center,unchanged,40028,18596.0,13.9,11.7,True,True
+340132,Maria Parham Health,moved,27077,6628.0,9.7,7.8,True,False
+340173,WakeMed Cary Hospital,unchanged,17064,0.0,5.4,2.9,True,False
+340032,CaroMont Regional Medical Center,unchanged,14227,994.0,9.9,4.1,True,False
+340075,UNC Health Blue Ridge - Morganton,unchanged,17518,4311.0,13.7,9.5,True,False
+340008,Scotland Memorial Hospital,unchanged,31598,18677.0,13.0,13.6,True,True
+340115,FirstHealth Moore Regional Hospital,unchanged,63429,76119.0,17.6,20.3,True,True
+340147,UNC Health Nash,unchanged,23094,10881.0,12.9,12.9,True,True
+341307,Pender Memorial Hospital,unchanged,23320,12158.0,12.8,10.9,True,True
+340084,Atrium Health Anson,unchanged,18135,7521.0,12.3,15.2,True,False
+340021,Atrium Health Cleveland,unchanged,16642,6397.0,12.6,8.4,True,False
+340130,Atrium Health Union,unchanged,24361,15215.0,10.1,8.6,True,True
+340188,Cape Fear Valley Hoke Hospital,moved,8376,0.0,10.2,2.9,False,False
+340003,Northern Regional Hospital,unchanged,35107,29837.0,17.3,17.5,True,True

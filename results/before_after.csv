@@ -1,0 +1,138 @@
+hospital_id,hospital_name,change,people_past_30_before,people_past_30_after,added_minutes_before,added_minutes_after,critical_before,critical_after
+340001,Atrium Health Cabarrus,unchanged,3970,0,8.5,4.0,false,false
+340002,Mission Hospital,unchanged,48173,23472,11.5,8.1,true,true
+340003,Northern Regional Hospital,unchanged,35107,29837,17.3,17.5,true,true
+340004,High Point Medical Center,unchanged,0,0,7.7,5.9,false,false
+340008,Scotland Memorial Hospital,unchanged,31598,18677,13.0,13.6,true,true
+340010,UNC Health Wayne,unchanged,58175,54328,16.1,16.0,true,true
+340013,Rutherford Regional Medical Center,unchanged,11053,11053,14.6,14.6,true,true
+340014,Novant Health Forsyth Medical Center,unchanged,2087,2087,2.9,1.2,false,false
+340015,Novant Health Rowan Medical Center,unchanged,1680,0,8.8,7.4,false,false
+340016,Harris Regional Hospital,unchanged,9785,6292,15.4,14.1,false,false
+340017,Pardee Hospital,unchanged,882,882,4.2,4.2,false,false
+340020,Central Carolina Hospital,unchanged,80461,53949,17.0,14.9,true,true
+340021,Atrium Health Cleveland,unchanged,16642,6397,12.6,8.4,true,false
+340023,AdventHealth Hendersonville,unchanged,0,0,4.6,2.9,false,false
+340024,Sampson Regional Medical Center,unchanged,28754,32162,16.4,16.1,true,true
+340027,UNC Lenoir Health Care,unchanged,51243,51243,17.8,17.8,true,true
+340028,Cape Fear Valley Medical Center,unchanged,96523,15702,14.9,8.2,true,true
+340030,Duke University Hospital,unchanged,2099,0,2.4,2.4,false,false
+340032,CaroMont Regional Medical Center,unchanged,14227,994,9.9,4.1,true,false
+340039,Iredell Memorial Hospital,unchanged,13376,16335,11.1,13.4,true,true
+340040,ECU Health Medical Center,unchanged,154500,101978,23.0,20.3,true,true
+340041,Caldwell Memorial Hospital,unchanged,14701,12392,13.1,12.4,true,true
+340042,Onslow Memorial Hospital,unchanged,176152,176152,28.2,27.3,true,true
+340047,Atrium Health Wake Forest Baptist,moved,0,1015,1.1,1.7,false,false
+340050,UNC Health Southeastern,unchanged,37684,41026,14.9,15.4,true,true
+340051,Watauga Medical Center,unchanged,10930,10930,18.9,19.2,true,true
+340053,Novant Health Presbyterian Medical Center,unchanged,0,0,1.1,0.4,false,false
+340060,UNC Rockingham Hospital,unchanged,69279,10176,15.2,14.8,true,true
+340061,UNC Hospitals,unchanged,7879,3722,8.6,7.4,false,false
+340064,Wilkes Medical Center,unchanged,45390,45390,20.3,20.3,true,true
+340068,Columbus Regional Healthcare System,unchanged,20430,19530,18.1,17.8,true,true
+340069,WakeMed Raleigh Campus,unchanged,22226,0,4.2,1.7,true,false
+340070,Alamance Regional Medical Center,unchanged,40028,18596,13.9,11.7,true,true
+340071,Cape Fear Valley Betsy Johnson Hospital,moved,56843,2227,10.7,7.8,true,false
+340075,UNC Health Blue Ridge - Morganton,unchanged,17518,4311,13.7,9.5,true,false
+340084,Atrium Health Anson,unchanged,18135,7521,12.3,15.2,true,false
+340085,Novant Health Thomasville Medical Center,unchanged,0,0,5.6,5.6,false,false
+340087,Mission Hospital McDowell,unchanged,3731,3731,12.5,12.5,false,false
+340090,UNC Health Johnston - Smithfield,moved,25089,2133,9.5,10.0,true,false
+340091,Moses H. Cone Memorial Hospital,unchanged,25200,0,9.8,2.0,true,false
+340096,Lexington Medical Center,unchanged,8305,7260,7.8,8.2,false,false
+340097,Hugh Chatham Memorial Hospital,unchanged,15742,15742,12.2,12.4,true,true
+340098,Atrium Health Pineville,unchanged,2584,0,3.6,2.6,false,false
+340099,ECU Health Roanoke-Chowan Hospital,unchanged,26446,26446,16.7,16.7,true,true
+340107,ECU Health Edgecombe Hospital,unchanged,4790,4790,10.9,10.8,false,false
+340109,Sentara Albemarle Medical Center,moved,56253,54290,24.1,22.1,true,true
+340113,Atrium Health Carolinas Medical Center,unchanged,0,0,1.3,1.3,false,false
+340114,UNC Health Rex Hospital,unchanged,1137,0,2.9,2.1,false,false
+340115,FirstHealth Moore Regional Hospital,unchanged,63429,76119,17.6,20.3,true,true
+340116,Frye Regional Medical Center,unchanged,1299,1299,4.4,4.3,false,false
+340119,Atrium Health Stanly,unchanged,42320,42320,18.9,18.9,true,true
+340120,ECU Health Duplin Hospital,unchanged,21127,21127,14.3,14.3,true,true
+340123,Randolph Hospital,unchanged,20138,20138,14.4,14.4,true,true
+340126,Wilson Medical Center,unchanged,10917,6550,14.2,14.9,true,false
+340127,Granville Health System,unchanged,6438,2304,8.3,5.6,false,false
+340129,Duke Health Lake Norman Hospital,moved,2950,0,9.1,5.4,false,false
+340130,Atrium Health Union,unchanged,24361,15215,10.1,8.6,true,true
+340131,CarolinaEast Medical Center,unchanged,79264,78247,28.3,27.2,true,true
+340132,Maria Parham Health,moved,27077,6628,9.7,7.8,true,false
+340141,Novant Health New Hanover Regional Medical Center,unchanged,178199,2719,18.0,8.1,true,false
+340142,Carteret General Hospital,unchanged,59979,59979,24.6,24.6,true,true
+340143,Catawba Valley Medical Center,unchanged,1080,1080,3.6,3.6,false,false
+340145,Atrium Health Lincoln,unchanged,17051,16050,10.6,10.5,true,true
+340147,UNC Health Nash,unchanged,23094,10881,12.9,12.9,true,true
+340151,ECU Health North Hospital,moved,10330,10855,15.2,15.8,true,true
+340155,Duke Regional Hospital,unchanged,712,712,2.6,3.0,false,false
+340156,Cherokee Indian Hospital,moved,0,0,7.9,9.0,false,false
+340158,Novant Health Brunswick Medical Center,moved,38411,14728,16.3,10.5,true,true
+340159,Person Memorial Hospital,unchanged,26151,25431,17.4,17.2,true,true
+340166,Atrium Health University City,unchanged,0,0,4.5,3.4,false,false
+340171,Novant Health Matthews Medical Center,unchanged,0,0,4.4,2.4,false,false
+340173,WakeMed Cary Hospital,unchanged,17064,0,5.4,2.9,true,false
+340183,Novant Health Huntersville Medical Center,moved,0,0,6.1,1.6,false,false
+340184,Haywood Regional Medical Center,unchanged,13173,13173,15.6,15.4,true,true
+340188,Cape Fear Valley Hoke Hospital,moved,8376,0,10.2,2.9,false,false
+340190,Novant Health Mint Hill Medical Center,unchanged,0,0,5.0,3.3,false,false
+340195,Novant Health Ballantyne Medical Center,unchanged,0,0,4.3,0.7,false,false
+341303,FirstHealth Montgomery Memorial Hospital,unchanged,12861,12861,14.1,14.5,true,true
+341304,ECU Health Bertie Hospital,unchanged,6484,5726,10.7,11.1,false,false
+341305,Swain Community Hospital,unchanged,1684,698,8.5,7.2,false,false
+341307,Pender Memorial Hospital,unchanged,23320,12158,12.8,10.9,true,true
+341311,Chatham Hospital,unchanged,14083,14083,12.8,12.8,true,true
+341314,Washington Regional Medical Center,unchanged,6669,6669,17.2,18.2,false,false
+341315,Cape Fear Valley-Bladen County Hospital,unchanged,14126,14126,14.5,14.5,true,true
+341316,Highlands-Cashiers Hospital,unchanged,6327,6550,21.5,19.7,false,false
+341317,Lifebrite Community Hospital of Stokes,moved,7908,8306,11.5,10.4,false,false
+341318,ECU Health Chowan Hospital,unchanged,11144,10627,15.5,15.0,true,true
+341319,Transylvania Regional Hospital,moved,12984,12212,17.6,15.0,true,true
+341320,Alleghany Memorial Hospital,unchanged,7313,7313,11.9,11.9,false,false
+341322,AdventHealth Polk,unchanged,8998,8998,9.0,9.0,false,false
+341323,Charles A. Cannon Jr. Memorial Hospital,moved,3677,3677,11.7,12.2,false,false
+341324,Outer Banks Hospital,unchanged,37016,37016,47.9,49.9,true,true
+341325,Ashe Memorial Hospital,unchanged,16596,16596,22.5,22.5,true,true
+341326,Angel Medical Center,moved,9017,9017,17.5,16.0,false,false
+341327,J. Arthur Dosher Memorial Hospital,unchanged,10231,8403,14.5,14.5,true,false
+341328,Erlanger Murphy Medical Center,unchanged,14637,14637,16.2,16.2,true,true
+341329,Blue Ridge Regional Hospital,unchanged,25112,24344,19.1,18.1,true,true
+NC-ahhunt,Atrium Health Huntersville ER,added,,0,,1.4,,false
+NC-annie,Annie Penn Hospital,added,,5884,,14.7,,false
+NC-apex,WakeMed Apex Healthplex ER,added,,0,,4.2,,false
+NC-arden,Mission South Asheville ER,added,,0,,3.8,,false
+NC-ballantyne,Atrium Health Ballantyne ER,added,,0,,1.0,,false
+NC-beaufort,ECU Health Beaufort Hospital,added,,35461,,21.6,,true
+NC-belmont,CaroMont Regional Medical Center - Belmont,added,,0,,2.6,,false
+NC-brier,WakeMed Brier Creek Healthplex ER,added,,0,,4.0,,false
+NC-clayton,UNC Health Johnston - Clayton,added,,0,,4.4,,false
+NC-clemmons,Novant Health Clemmons Medical Center,added,,0,,2.1,,false
+NC-concord,Atrium Health Concord ER,added,,0,,2.4,,false
+NC-davie,Davie Medical Center,added,,0,,3.1,,false
+NC-draw,Cone Health Drawbridge Parkway ER,added,,11412,,4.3,,true
+NC-dukeral,Duke Raleigh Hospital,added,,0,,1.8,,false
+NC-fhhoke,FirstHealth Moore Regional Hospital - Hoke,added,,0,,3.0,,false
+NC-franklin,Maria Parham Franklin ER,added,,23981,,11.1,,true
+NC-garner,WakeMed Garner Healthplex ER,added,,0,,4.5,,false
+NC-harnett,Central Harnett Hospital,added,,22979,,9.3,,true
+NC-harrisburg,Atrium Health Harrisburg ER,added,,0,,3.5,,false
+NC-hillsb,UNC Hospitals Hillsborough Campus,added,,1187,,4.3,,false
+NC-hollysp,UNC Health Rex Holly Springs Hospital,added,,0,,7.1,,false
+NC-kannapolis,Atrium Health Kannapolis ER,added,,0,,3.7,,false
+NC-kernersville,Novant Health Kernersville Medical Center,added,,0,,5.2,,false
+NC-kingsmt,Atrium Health Kings Mountain,added,,3223,,7.5,,false
+NC-lakenorman,Atrium Health Lake Norman,added,,0,,1.2,,false
+NC-mchp,Cone Health MedCenter High Point ER,added,,0,,4.6,,false
+NC-mercy,Atrium Health Mercy,added,,0,,0.4,,false
+NC-mtholly,CaroMont Mount Holly ER,added,,0,,3.3,,false
+NC-mtisland,Atrium Health Mountain Island ER,added,,0,,2.9,,false
+NC-providence,Atrium Health Providence ER,added,,0,,3.2,,false
+NC-richmond,FirstHealth Moore Regional Hospital - Richmond,added,,8381,,16.3,,false
+NC-scottshill,Novant Health Scotts Hill Medical Center,added,,23042,,9.2,,true
+NC-southpark,Atrium Health SouthPark ER,added,,0,,3.6,,false
+NC-steelecreek,Atrium Health Steele Creek ER,added,,774,,6.1,,false
+NC-unionwest,Atrium Health Union West,added,,0,,3.6,,false
+NC-valdese,UNC Health Blue Ridge - Valdese,added,,0,,4.6,,false
+NC-waxhaw,Atrium Health Waxhaw ER,added,,0,,6.5,,false
+NC-wendell,WakeMed Wendell Healthplex ER,added,,1398,,7.0,,false
+NC-wesley,Wesley Long Hospital,added,,0,,2.2,,false
+NC-wmnorth,WakeMed North Hospital,added,,4477,,3.5,,false

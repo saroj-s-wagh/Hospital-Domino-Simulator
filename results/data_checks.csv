@@ -1,0 +1,16 @@
+check_name,found,allowed,result
+duplicate ER ids,0.0,0,PASS
+ERs without a location or county,0.0,0,PASS
+NC ERs placed outside NC,0.0,0,PASS
+NC ERs placed only by town or ZIP,0.0,0,PASS
+Medicare-listed NC ERs now missing,0.0,0,PASS
+two ERs within 0.2 miles,0.0,0,PASS
+drive-time rows lost in joins,0.0,0,PASS
+drive times outside 0-90 minutes,0.0,0,PASS
+neighborhoods counted twice,0.0,0,PASS
+closures that shorten a trip,0.0,0,PASS
+"NC neighborhoods missing (expected 7,111)",0.0,0,PASS
+"NC population missing (2020 census 10,439,388)",0.0,0,PASS
+ERs with no yearly visits,0.0,0,PASS
+scores outside 0-100,0.0,0,PASS
+ERs with estimated or split visit counts,59.0,70,PASS
