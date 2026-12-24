@@ -1,10 +1,10 @@
-"""Step 7: exports the results to the files the web map reads (map/*.json). Needs Node: cd scripts && npm install"""
+"""Step 7: exports the results to the files the web map reads (docs/*.json). Needs Node: cd scripts && npm install"""
 import base64, json, subprocess, sys
 from pathlib import Path
 import duckdb, numpy as np, pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "map"
+OUT = ROOT / "docs"
 SCALE = 60          # map units per pixel of the 975 x 420 base map
 con = duckdb.connect(str(ROOT / "domino.duckdb"), read_only=True)
 near_pin = set(pd.read_csv(ROOT / "data" / "er_site_changes.csv", dtype=str).query("location_from in ['nearest cross street', 'middle of its street']").site_id)

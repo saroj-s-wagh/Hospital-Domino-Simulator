@@ -3,6 +3,11 @@
 <title>Hospital Domino Simulator: North Carolina</title>
 <meta name="description" content="Close any of North Carolina's 137 civilian emergency rooms and see who would be left more than 30 minutes from the next one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which ERs can North Carolina least afford to lose?">
+<meta property="og:description" content="Close any of North Carolina's 137 civilian emergency rooms and see who would be left more than 30 minutes from the next one.">
+<meta property="og:url" content="https://saroj-s-wagh.github.io/Hospital-Domino-Simulator/">
+<meta property="og:image" content="https://saroj-s-wagh.github.io/Hospital-Domino-Simulator/preview.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1526);--ink:light-dark(#10203a,#eef3fb);--mute:light-dark(#4d5b73,#a9b7cf);--sign:light-dark(#00438c,#0a3a75);--land:light-dark(#eef1f5,#17243a);--line:light-dark(#c3ccd9,#33445f);--er:light-dark(#00438c,#7db4f5);--hit:light-dark(#d9480f,#ff8a4c);--soft:light-dark(#f2b48f,#c07a55);--field:light-dark(#fff,#13203a)}
@@ -69,7 +74,7 @@ input{width:100%}button{cursor:pointer;font-weight:600}
  <h3>How it works</h3><ul><li>Drive times run from every North Carolina census neighborhood, and those just over the state line, to nearby ERs over main roads. If no other ER is within 90 minutes, 90 is used.</li><li>People counts include residents of neighboring states whose nearest ER is in North Carolina.</li><li>The count of 50 depends on the drive times. It would be 24 if every drive were 15% shorter and 69 if 15% longer. In a check of 140 trips, a public routing service gave times about 15% longer than these.</li><li>Rural means USDA rural-urban codes 4 to 9.</li></ul></div><div>
  <h3>Which ERs are included</h3><ul><li>The Medicare list has 97 ERs in the state. It leaves out second campuses and stand-alone ERs that share a license, so 40 open sites were added from hospital websites and state filings.</li><li>ERs just over the Virginia, South Carolina, Tennessee and Georgia lines count as places people can go, but are not ranked.</li><li>Military and veterans hospitals are left out. This matters most for Onslow Memorial, next to the Camp Lejeune naval hospital, and for Fayetteville, next to Fort Bragg.</li></ul>
  <h3>What to be careful with</h3><ul><li>"Likely to get busier" is a shortlist based on distance and size, not a forecast. No patient numbers are given because tests on real closures did not support them.</li><li>59 ERs have estimated visit counts. Leave visits out of the score and 8 of the top 10 stay in the top 10.</li><li>8 ER pins are at the nearest cross street or the middle of the street.</li></ul>
- <h3>Sources</h3><p class="small"><a href="https://data.cms.gov/provider-data/dataset/xubh-q36u">Medicare hospital list</a>, <a href="https://info.ncdhhs.gov/dhsr/data/Hllistco.pdf">state hospital list</a>, <a href="https://data.cms.gov/provider-data/dataset/yv7e-xc69">ER visits, 2024</a>, state Certificate of Need filings, hospital websites, 2020 Census population, Census roads and addresses, USDA rural codes 2023. ER list as of December 2026.</p></div></div></section>
+ <h3>Sources</h3><p class="small"><a href="https://data.cms.gov/provider-data/dataset/xubh-q36u">Medicare hospital list</a>, <a href="https://info.ncdhhs.gov/dhsr/data/Hllistco.pdf">state hospital list</a>, <a href="https://data.cms.gov/provider-data/dataset/yv7e-xc69">ER visits, 2024</a>, state Certificate of Need filings, hospital websites, 2020 Census population, Census roads and addresses, USDA rural codes 2023. ER list as of December 2026.</p><p class="small">Built by Saroj Wagh. <a href="https://github.com/saroj-s-wagh/Hospital-Domino-Simulator">Code, data and methods on GitHub</a>.</p></div></div></section>
 </main>
 <script>
 {

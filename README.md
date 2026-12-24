@@ -4,7 +4,9 @@
 
 This project closes each of the state's 137 civilian emergency rooms (ERs), one at a time, and measures who would be left more than 30 minutes from the next one. It uses free public data, SQL and Python.
 
-![The interactive map with ECU Health Medical Center closed: 101,978 people would be more than 30 minutes from an ER](map/preview.png)
+**[Open the interactive map](https://saroj-s-wagh.github.io/Hospital-Domino-Simulator/)**
+
+[![The interactive map with ECU Health Medical Center closed: 101,978 people would be more than 30 minutes from an ER](docs/preview.png)](https://saroj-s-wagh.github.io/Hospital-Domino-Simulator/)
 
 ## What it found
 
@@ -66,7 +68,7 @@ python scripts/run_sql.py
 **Open the interactive map on a computer:**
 
 ```bash
-python -m http.server --directory map
+python -m http.server --directory docs
 ```
 
 Then go to `http://localhost:8000`.
@@ -92,5 +94,5 @@ NODE_PATH=scripts/node_modules python scripts/export_map.py
 | [`sql/`](sql) | DuckDB SQL: star schema, closure impact, score, data checks, findings |
 | [`scripts/`](scripts) | Python: road network, shortest routes, visit estimates, map export |
 | [`results/`](results) | Findings, data checks and all scores as CSV |
-| [`map/`](map) | The interactive map |
+| [`docs/`](docs) | The [interactive map](https://saroj-s-wagh.github.io/Hospital-Domino-Simulator/), hosted with GitHub Pages |
 | [`notebook/`](notebook) | The notebook, with its results saved |
